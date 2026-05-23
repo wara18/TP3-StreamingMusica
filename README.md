@@ -1,6 +1,6 @@
 # TP3 - Music Streaming Backend
 
-Backend REST desarrollado en Java 17 + Spring Boot para la materia Programación Orientada a Objetos Avanzada (DACEFyN - UNLaR).
+Backend REST desarrollado en Java 17 + Spring Boot para la materia Programación 3 (UNLaR).
 
 ## Tecnologías
 
@@ -117,6 +117,9 @@ Productora
 
 Importar el archivo `TP3_COLECCION_DE_PRUEBAS.json` incluido en el repositorio.
 
-## Autor
+## INTEGRANTES
+-Martin Francisco - EISI1534 - ISI - 46.788.188
+-Avila Wara - EISI1510 - ISI - 46.870.396
+-Peralta Lautaro - EISI1589 - ISI - 46788963
+-Nuñez Castelli Santiago - EISI1587 - ISI - 47242651
 
-Balbe - DACEFyN, UNLaR
